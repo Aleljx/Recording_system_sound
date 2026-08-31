@@ -1,0 +1,5 @@
+pyaudiowpatch
+lameenc
+numpy
+mutagen
+PyQt5
